@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PianoTuner Support</title>
+<style>
+:root { --bg: #fbfaf7; --text: #1d1d1f; --muted: #5f5f66; --accent: #2f5d8a; }
+@media (prefers-color-scheme: dark) { :root { --bg: #161618; --text: #ececef; --muted: #a1a1a8; --accent: #8bb8e8; } }
+body { margin: 0; background: var(--bg); color: var(--text);
+       font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 16px 3rem; }
+h1 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 1.25rem; }
+ul { padding-left: 1.2rem; } li { margin: 0.6rem 0; }
+a { color: var(--accent); }
+nav { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid color-mix(in srgb, var(--muted) 30%, transparent);
+      color: var(--muted); font-size: 0.9rem; }
+nav a { margin-right: 1.25rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>PianoTuner Support</h1>
+<p>PianoTuner listens to your piano and shows how far each string is from its target pitch, with targets stretched the way a real piano's are.</p>
+<ul>
+<li><strong>Getting a reading.</strong> Allow microphone access, set the iPhone on the music desk and play one key firmly. The large letter names the key and the number shows how many cents it is off. If nothing shows, check Settings › PianoTuner › Microphone.</li>
+<li><strong>One key at a time.</strong> Tap a key on the keyboard strip to lock it, so the reading stays on that key while you turn the pin. Tap &quot;Locked&quot; to return to automatic.</li>
+<li><strong>A reading that moves.</strong> When two or three strings of a unison sound together they beat, and PianoTuner flags the reading. Mute all but one string for a steady reading, tune it, then tune the others to it.</li>
+<li><strong>Stretch.</strong> The targets start from typical stretch values. For targets fitted to your piano, open Settings › Piano › Measure this piano and play the keys it asks for, with one string of each sounding.</li>
+<li><strong>Your data.</strong> PianoTuner collects nothing: see the <a href="privacy.html">privacy policy</a>.</li>
+</ul>
+<p>Tuning a piano means turning tuning pins under high tension. If you have not done it before, learn the technique first or ask a piano technician.</p>
+<p>To report a problem or ask a question, open an issue at <a href="https://github.com/alexcberk/pianotuner-support/issues">github.com/alexcberk/pianotuner-support/issues</a>. Please include your iPhone model, its iOS version and the key you were tuning.</p>
+<nav><a href="index.html">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+</main>
+</body>
+</html>
